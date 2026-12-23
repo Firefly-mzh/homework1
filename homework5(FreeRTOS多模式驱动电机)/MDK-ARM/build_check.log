@@ -1,0 +1,13 @@
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'D:\NUAA\CKYF\software\MDK-ARM\Keil_v5\ARM\ARMCC\Bin'
+Build target 'homework5'
+compiling app_servo.c...
+../Core/Inc/app_input.h(6): warning:  #1-D: last line of file ends without a newline
+  void Input_GetMode(void);
+../Core/Src/app_servo.c(22): warning:  #1-D: last line of file ends without a newline
+  }
+../Core/Src/app_servo.c: 2 warnings, 0 errors
+linking...
+Program Size: Code=16804 RO-data=1316 RW-data=184 ZI-data=13376  
+FromELF: creating hex file...
+"homework5\homework5.axf" - 0 Error(s), 2 Warning(s).
+Build Time Elapsed:  00:00:01
